@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Sunset 1982 - Synthwave Melody</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title-section">
+            <h1 class="title">RETRO SUNSET 1982</h1>
+            <p class="subtitle">As daylight fades into chrome</p>
+            <p class="description">Silky dreamwave synths • Smooth outrun basslines • Cinematic retrowave glow</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="speedSlider" class="control-label">Playback Speed</label>
+                <div class="slider-container">
+                    <input type="range" id="speedSlider" class="slider" min="0.5" max="2.0" step="0.1" value="1.0">
+                    <span id="speedValue" class="speed-value">1.0x</span>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <button id="playPauseBtn" class="control-btn">▶ Play</button>
+                <button id="stopBtn" class="control-btn">⏹ Stop</button>
+            </div>
+        </div>
+
+        <div class="visualizer">
+            <div class="wave-line"></div>
+            <div class="wave-line"></div>
+            <div class="wave-line"></div>
+            <div class="wave-line"></div>
+            <div class="wave-line"></div>
+        </div>
+
+        <div class="info">
+            <p>The sun sets, but the feeling stays forever.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <footer class="footer">
+        <p>Made with ❤️ in Sweden by Amir Hemmatnia</p>
+    </footer>
+</body>
+</html>
+

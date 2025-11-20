@@ -44,6 +44,3 @@ build/
 *.temp
 .cache/
 
-# Exclude retro-synthwave subdirectory
-retro-synthwave/
-
