@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drum Kit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RETRO DRUM KIT</h1>
+        <p class="instructions">Press the keys or click the buttons to play sounds</p>
+        
+        <div class="console-toggle">
+            <label class="toggle-label">
+                <input type="checkbox" id="verboseToggle" checked>
+                <span class="toggle-text">Verbose Browser Console</span>
+            </label>
+        </div>
+        
+        <div class="main-content">
+            <div class="drum-kit">
+            <button class="drum-pad" data-key="w">
+                <span class="key">W</span>
+                <span class="sound-name">Tom 1</span>
+            </button>
+            
+            <button class="drum-pad" data-key="a">
+                <span class="key">A</span>
+                <span class="sound-name">Tom 2</span>
+            </button>
+            
+            <button class="drum-pad" data-key="s">
+                <span class="key">S</span>
+                <span class="sound-name">Tom 3</span>
+            </button>
+            
+            <button class="drum-pad" data-key="d">
+                <span class="key">D</span>
+                <span class="sound-name">Tom 4</span>
+            </button>
+            
+            <button class="drum-pad" data-key="j">
+                <span class="key">J</span>
+                <span class="sound-name">Snare</span>
+            </button>
+            
+            <button class="drum-pad" data-key="k">
+                <span class="key">K</span>
+                <span class="sound-name">Hi-Hat</span>
+            </button>
+            
+            <button class="drum-pad" data-key="l">
+                <span class="key">L</span>
+                <span class="sound-name">Kick Bass</span>
+            </button>
+            
+            <button class="drum-pad" data-key="m">
+                <span class="key">M</span>
+                <span class="sound-name">Crash</span>
+            </button>
+            
+            <button class="drum-pad" data-key="n">
+                <span class="key">N</span>
+                <span class="sound-name">Clap</span>
+            </button>
+            </div>
+
+            <!-- Visual Console Display -->
+            <div class="console-display" id="consoleDisplay">
+                <div class="console-header">
+                    <span>KEY PRESS CONSOLE</span>
+                    <button class="console-refresh-btn" id="consoleRefreshBtn" title="Clear console logs">🔄</button>
+                </div>
+                <div class="console-logs" id="consoleLogs"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    
+    <footer class="footer">
+        <p>Made with ❤️ in Sweden by Amir Hemmatnia</p>
+    </footer>
+</body>
+</html>
+
